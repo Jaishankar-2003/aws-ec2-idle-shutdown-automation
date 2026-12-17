@@ -1,0 +1,19 @@
+
+{
+  "source": [
+    "aws.cloudwatch"
+  ],
+  "detail-type": [
+    "CloudWatch Alarm State Change"
+  ],
+  "detail": {
+    "alarmName": [
+      "EC2-CPU-Idle-Alarm"
+    ],
+    "state": {
+      "value": [
+        "ALARM"
+      ]
+    }
+  }
+}
